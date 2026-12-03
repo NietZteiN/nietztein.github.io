@@ -9,9 +9,18 @@
 		{ id: 'adaptation', label: 'Training & unlearning' },
 		{ id: 'reasoning', label: 'Reasoning' },
 		{ id: 'science', label: 'Science mapping' },
+		{ id: 'symbiosis', label: 'Human–AI symbiosis' },
 		{ id: 'meaning', label: 'Meaning & representation' }
 	];
 	var DETAILS = {
+		'inference-at-the-speed-of-cognition-human-participation-in-a-superintelligent-future': {
+			topics: ['symbiosis'],
+			question: 'How can people participate in decisions when AI systems reason faster than they can?'
+		},
+		'bullshit-jobs-without-knowing-it-ceremonial-human-authority-under-superintelligence': {
+			topics: ['symbiosis'],
+			question: 'When might people keep their jobs while losing the authority to make decisions?'
+		},
 		'do-machines-struggle-where-humans-do-obfuscation-as-a-probe-of-human-and-machine-code-comprehension': {
 			topics: ['comprehension'],
 			question: 'Where do humans and language models struggle when code is deliberately made harder to read?'

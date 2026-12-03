@@ -62,7 +62,7 @@ export default async function ({ newPage, baseUrl, assert, outDir }) {
 		await page.waitFor(() => document.querySelector('.publication-filter[data-topic="meaning"]').getAttribute('aria-pressed') === 'true');
 		await page.screenshot(path.join(outDir, 'update-publications-' + theme + '.png'));
 		await page._send('Emulation.setEmulatedMedia', { media: 'print' });
-		assert.equal(await page.eval(() => Array.from(document.querySelectorAll('#publicationsContent .pub-block')).filter((el) => getComputedStyle(el).display !== 'none').length), 12);
+		assert.equal(await page.eval(() => Array.from(document.querySelectorAll('#publicationsContent .pub-block')).filter((el) => getComputedStyle(el).display !== 'none').length), 14);
 		assert.equal(await page.eval(() => getComputedStyle(document.querySelector('#home-discovery')).display), 'none');
 		assert.equal(await page.eval(() => document.querySelector('#home-background-copy').getBoundingClientRect().height > 0), true, 'Full biography prints even when its disclosure is closed');
 		await page._send('Emulation.setEmulatedMedia', { media: '' });

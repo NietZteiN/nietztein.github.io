@@ -26,6 +26,32 @@
     "story": "obfuscation-src"
   },
   {
+    "id": "inference-at-the-speed-of-cognition-human-participation-in-a-superintelligent-future",
+    "title": "Inference at the Speed of Cognition: Human Participation in a Superintelligent Future",
+    "authors": [
+      "J. V. Le"
+    ],
+    "authorsText": "J. V. Le",
+    "year": 2027,
+    "section": "Workshop papers",
+    "venue": "Accepted for presentation at the AAAI-27 Workshop on Intelligence Symbiosis: Emergent Ethics and Infrastructure for Human–AI Co-existence (IntelliSym 2027).",
+    "links": [],
+    "story": null
+  },
+  {
+    "id": "bullshit-jobs-without-knowing-it-ceremonial-human-authority-under-superintelligence",
+    "title": "Bullshit Jobs Without Knowing It: Ceremonial Human Authority under Superintelligence",
+    "authors": [
+      "J. V. Le"
+    ],
+    "authorsText": "J. V. Le",
+    "year": 2027,
+    "section": "Workshop papers",
+    "venue": "Accepted for presentation at the AAAI-27 Workshop on Intelligence Symbiosis: Emergent Ethics and Infrastructure for Human–AI Co-existence (IntelliSym 2027).",
+    "links": [],
+    "story": null
+  },
+  {
     "id": "attributing-gains-in-paired-training-objective-or-data-direction",
     "title": "Attributing Gains in Paired Training: Objective or Data Direction?",
     "authors": [

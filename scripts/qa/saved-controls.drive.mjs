@@ -12,7 +12,7 @@ export default async function ({ newPage, baseUrl, assert, outDir }) {
 		const waitCount = () => page.waitFor(() => document.querySelector('[data-saved-count]').textContent === String(window.SavedStore.snapshot().length));
 		await page.goto(baseUrl + '#/publications');
 		await page.waitFor('.publication-actions .saved-control');
-		assert.equal(await page.eval(() => document.querySelectorAll('#publicationsContent .saved-control').length), 12);
+		assert.equal(await page.eval(() => document.querySelectorAll('#publicationsContent .saved-control').length), 14);
 		await page.click('.publication-actions .saved-control');
 		assert.equal(await page.eval(() => document.activeElement.className), 'saved-control');
 		assert.equal(await page.eval(() => document.querySelector('.publication-actions .saved-control').getAttribute('aria-pressed')), 'true');

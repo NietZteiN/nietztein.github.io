@@ -17,7 +17,7 @@ export default async function ({ newPage, baseUrl, assert, outDir, root }) {
 			await page.waitFor('.connections-publication');
 			assert.equal(await page.eval(() => document.querySelectorAll('.connections-publication').length), 8);
 			assert.deepEqual(await page.eval(() => Array.from(document.querySelectorAll('#publicationsContent .pub-block .lucida-console.h5')).map((item) => item.textContent.replace(/\s+/g, ' ').trim())), publications.map((paper) => paper.title), 'Source titles and map/palette selectors stay intact');
-			assert.equal(await page.eval(() => document.querySelectorAll('#publicationsContent .pub-block').length), 12);
+			assert.equal(await page.eval(() => document.querySelectorAll('#publicationsContent .pub-block').length), 14);
 			await page.click('.connections-publication a[href*="#/post/benchmarks-we-actually-need"]');
 			await page.waitFor('#blogPostView[data-rendered-slug="benchmarks-we-actually-need"] .connections-article');
 			assert.equal(await page.eval(() => document.querySelectorAll('#blogPostView .connections-article').length), 1);
@@ -50,7 +50,7 @@ export default async function ({ newPage, baseUrl, assert, outDir, root }) {
 			await page.screenshot(path.join(outDir, 'connections-article-' + theme + '-' + width + '.png'));
 			await page._send('Emulation.setEmulatedMedia', { media: 'print' });
 			assert.equal(await page.eval(() => Array.from(document.querySelectorAll('.content-connections')).every((box) => getComputedStyle(box).display === 'none')), true);
-			assert.equal(await page.eval(() => Array.from(document.querySelectorAll('#publicationsContent .pub-block')).filter((box) => getComputedStyle(box).display !== 'none').length), 12);
+			assert.equal(await page.eval(() => Array.from(document.querySelectorAll('#publicationsContent .pub-block')).filter((box) => getComputedStyle(box).display !== 'none').length), 14);
 			assert.deepEqual(page.errors.filter((error) => error.type === 'exception'), []);
 			assert.deepEqual(page.badRequests.filter((request) => request.url.startsWith(baseUrl)), []);
 			await page.close();
